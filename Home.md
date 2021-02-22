@@ -1,1 +1,1 @@
-Welcome to the MyForo wiki!
+# Welcome to the MyForo wiki!
